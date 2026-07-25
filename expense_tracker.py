@@ -35,40 +35,6 @@ def display_menu():
     print("7. Exit")
     print("=" * 40)
 
-def main():
-    """Main function of the program."""
-
-    while True:
-
-        display_menu()
-
-        choice = input("\nEnter your choice (1-7): ")
-
-        if choice == "1":
-            add_expense()
-
-        elif choice == "2":
-            view_expenses()
-
-        elif choice == "3":
-            search_expense()
-
-        elif choice == "4":
-            delete_expense()
-
-        elif choice == "5":
-            total_spending()
-
-        elif choice == "6":
-            update_expense()
-
-        elif choice == "7":
-            print("\nThank you for using Personal Expense Tracker!")
-            break
-
-        else:
-            print("\nInvalid choice! Please try again.")
-
 
 # ==================================================
 # Add Expense
